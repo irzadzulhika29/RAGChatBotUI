@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RAG Chatbot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-a" aria-hidden="true"></div>
+    <div class="orb orb-b" aria-hidden="true"></div>
+    <div class="grid" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <p class="title">RAG Chatbot</p>
+            <p class="subtitle">Tanya apa pun tentang data Anda</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="ghost" id="clearBtn" type="button">Reset</button>
+          <span class="status"><span class="dot"></span>Online</span>
+        </div>
+      </header>
+
+      <section class="chat" aria-live="polite">
+        <ul id="messages" class="messages"></ul>
+      </section>
+
+      <section class="suggestions" aria-label="Contoh pertanyaan">
+        <button class="chip" type="button">Apa itu RAG dan kenapa dipakai?</button>
+        <button class="chip" type="button">Ringkas data knowledge terakhir</button>
+        <button class="chip" type="button">Beri contoh penggunaan TiDB</button>
+      </section>
+
+      <form class="composer" id="composer">
+        <div class="input-wrap">
+          <textarea
+            id="prompt"
+            name="prompt"
+            rows="1"
+            placeholder="Ketik pertanyaan..."
+            autocomplete="off"
+          ></textarea>
+          <span class="helper" id="helper">Shift + Enter untuk baris baru</span>
+        </div>
+        <button class="send" id="sendBtn" type="submit">
+          <span>Kirim</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M3.4 20.6 21 12 3.4 3.4 3 10l12 2-12 2z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </form>
+
+      <footer class="footnote">Powered by RAG + TiDB</footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
